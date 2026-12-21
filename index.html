@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#fce9ee" />
+  <title>A Little Garden of Love for Celsie Olivia ♡</title>
+
+  <!-- Google Fonts for cute handwritten & soft rounded aesthetic -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Dancing+Script:wght@600;700&family=Quicksand:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient floating petals & sparkles -->
+  <div id="ambient-layer" class="ambient-layer" aria-hidden="true"></div>
+  <div id="burst-layer" class="burst-layer" aria-hidden="true"></div>
+
+  <!-- Mobile-first App Shell -->
+  <div class="app-shell">
+    <!-- Decorative Top Scalloped Bunting Dots -->
+    <div class="top-garland" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span>
+    </div>
+
+    <!-- Top Corner Leaf & Flower Decoration (Scene 1 style, subtle across app) -->
+    <svg class="corner-botanical corner-top-left" viewBox="0 0 110 80" aria-hidden="true">
+      <path d="M-6,10 Q42,4 66,34 Q28,44 -6,10 Z" fill="#c7d5c0" opacity="0.75" />
+      <path d="M12,-6 Q46,16 32,48 Q6,26 12,-6 Z" fill="#b4c7ad" opacity="0.65" />
+      <circle cx="14" cy="18" r="14" fill="#f3b8c9" />
+      <circle cx="14" cy="18" r="6" fill="#fae6ec" />
+    </svg>
+
+    <!-- Sticky Top Bar -->
+    <header class="top-bar">
+      <div class="top-left-controls">
+        <button id="back-btn" class="back-pill hidden" type="button" aria-label="Kembali ke scene sebelumnya">
+          <span>‹</span>
+        </button>
+        <div class="scene-pill" id="scene-pill">
+          <span class="scene-pill-icon" id="scene-pill-icon" aria-hidden="true">✿</span>
+          <span id="scene-pill-text">Scene 1 of 6</span>
+        </div>
+      </div>
+
+      <button
+        id="music-btn"
+        class="music-btn"
+        type="button"
+        aria-label="Putar atau hentikan musik lembut"
+        aria-pressed="false"
+        title="Musik Lembut"
+      >
+        <span class="music-note">♪</span>
+        <span class="music-waves" aria-hidden="true">
+          <i></i><i></i><i></i>
+        </span>
+      </button>
+    </header>
+
+    <!-- Main Scenes Container -->
+    <main class="scenes-container" id="scenes-container">
+      <!-- ==================== SCENE 1: ENVELOPE COVER ==================== -->
+      <section class="scene scene-active" data-scene="1" aria-label="Scene 1: Pembuka">
+        <div class="scene-inner scene-center">
+          <p class="eyebrow-text">For My Favorite Person</p>
+          <h1 class="script-title hero-name">
+            Celsie Olivia <span class="pulse-heart" aria-hidden="true">♡</span>
+          </h1>
+          <p class="subtitle-text">Someone has sent you a little happiness today.</p>
+          <div class="sender-chip">
+            <span>💌</span> From: <strong>Muhammad Dzaki</strong>
+          </div>
+
+          <!-- Interactive Cute Envelope -->
+          <div class="envelope-stage">
+            <span class="sparkle sparkle-tl" aria-hidden="true">✦</span>
+            <span class="sparkle sparkle-br" aria-hidden="true">✦</span>
+
+            <button
+              id="envelope-card"
+              class="envelope-btn"
+              type="button"
+              aria-label="Buka amplop hadiah untuk Celsie Olivia"
+            >
+              <svg class="envelope-svg" viewBox="0 0 320 220" role="img" aria-label="Amplop surat cinta pastel">
+                <defs>
+                  <linearGradient id="envBody" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#fbd7e6" />
+                    <stop offset="100%" stop-color="#f6c1d7" />
+                  </linearGradient>
+                  <linearGradient id="envFlap" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#fde4ef" />
+                    <stop offset="100%" stop-color="#f7cadc" />
+                  </linearGradient>
+                </defs>
+
+                <!-- Envelope Base -->
+                <rect x="10" y="14" width="300" height="192" rx="22" fill="url(#envBody)" />
+
+                <!-- Side triangles -->
+                <path d="M12,26 L160,118 L12,196 Z" fill="#f9cee0" opacity="0.7" />
+                <path d="M308,26 L160,118 L308,196 Z" fill="#f9cee0" opacity="0.7" />
+
+                <!-- Bottom fold -->
+                <path d="M16,202 L160,104 L304,202 Z" fill="#f4bfd4" opacity="0.65" />
+
+                <!-- Decorative pastel ribbon band -->
+                <rect x="10" y="162" width="300" height="10" fill="#fff5f8" opacity="0.8" />
+
+                <!-- Top Flap (animated on open) -->
+                <g class="envelope-flap">
+                  <path d="M16,20 Q160,140 304,20 L160,118 Z" fill="url(#envFlap)" />
+                  <path d="M16,20 L160,118 L304,20" fill="none" stroke="#f2b2cc" stroke-width="1.5" opacity="0.65" />
+                </g>
+
+                <!-- Cute Wax Heart Seal -->
+                <g class="envelope-seal">
+                  <circle cx="160" cy="112" r="24" fill="#df7b9d" />
+                  <circle cx="160" cy="112" r="19" fill="#ea8fae" />
+                  <path
+                    d="M160,122 C160,122 148,114 148,107 C148,103 151,100 155,100 C157.5,100 159.2,101.5 160,103 C160.8,101.5 162.5,100 165,100 C169,100 172,103 172,107 C172,114 160,122 160,122 Z"
+                    fill="#fff8fb"
+                  />
+                </g>
+
+                <!-- Little flowers on bottom ribbon -->
+                <g class="env-mini-flower" transform="translate(46, 168)">
+                  <ellipse cx="-10" cy="4" rx="10" ry="4.5" transform="rotate(-18 -10 4)" fill="#9cb598" />
+                  <ellipse cx="10" cy="5" rx="11" ry="4.5" transform="rotate(20 10 5)" fill="#8fa98b" />
+                  <circle cx="0" cy="-2" r="9" fill="#e57a99" />
+                  <circle cx="0" cy="-2" r="3.5" fill="#fff6f8" />
+                  <circle cx="17" cy="-6" r="5" fill="#ffffff" />
+                  <circle cx="17" cy="-6" r="2" fill="#e57a99" />
+                </g>
+                <g class="env-mini-flower" transform="translate(262, 168)">
+                  <ellipse cx="9" cy="4" rx="9" ry="4" transform="rotate(20 9 4)" fill="#9cb598" />
+                  <circle cx="0" cy="-1" r="7.5" fill="#e57a99" />
+                  <circle cx="0" cy="-1" r="3" fill="#fff6f8" />
+                </g>
+              </svg>
+            </button>
+          </div>
+
+          <button id="open-gift-btn" class="primary-btn" type="button">
+            <span>Buka Hadiahnya</span>
+            <span aria-hidden="true">💌</span>
+          </button>
+
+          <!-- Bottom-right decorative flower & leaf -->
+          <svg class="scene1-corner-flower" viewBox="0 0 120 100" aria-hidden="true">
+            <path d="M18,16 Q72,14 90,54 Q40,56 18,16 Z" fill="#c7d5c0" opacity="0.85" />
+            <path d="M16,20 Q28,72 56,92 Q56,46 16,20 Z" fill="#b7c9b0" opacity="0.8" />
+            <path d="M36,28 Q84,32 106,66 Q58,68 36,28 Z" fill="#d0ddc9" opacity="0.7" />
+            <circle cx="52" cy="44" r="15" fill="#f5c6d6" />
+            <circle cx="52" cy="44" r="6.5" fill="#e58ca8" />
+          </svg>
+        </div>
+
+        <footer class="scene-footer">A Little Garden of Love for Celsie • From Muhammad Dzaki</footer>
+      </section>
+
+      <!-- ==================== SCENE 2: CUTE BOUQUET ==================== -->
+      <section class="scene" data-scene="2" aria-label="Scene 2: Buket Bunga Animasi">
+        <div class="scene-inner scene-center">
+          <h2 class="script-title scene-heading">
+            Bunga kecil untuk<br />perempuan paling istimewa.
+          </h2>
+          <p class="subtitle-text">Tap each cute flower to reveal a message</p>
+
+          <!-- Cute Animated Bouquet SVG -->
+          <div class="bouquet-stage">
+            <!-- Fluttering Butterflies -->
+            <svg class="butterfly butterfly-pink" viewBox="0 0 40 30" aria-hidden="true">
+              <g class="butterfly-wings">
+                <ellipse cx="12" cy="14" rx="9" ry="7" fill="#f4a8c0" />
+                <ellipse cx="28" cy="14" rx="9" ry="7" fill="#f4a8c0" />
+                <circle cx="14" cy="19" r="5" fill="#f9c8d8" />
+                <circle cx="26" cy="19" r="5" fill="#f9c8d8" />
+              </g>
+              <rect x="19" y="8" width="2" height="14" rx="1" fill="#7c4759" />
+            </svg>
+
+            <svg class="butterfly butterfly-sage" viewBox="0 0 40 30" aria-hidden="true">
+              <g class="butterfly-wings">
+                <ellipse cx="12" cy="14" rx="8.5" ry="6.5" fill="#b7cab0" />
+                <ellipse cx="28" cy="14" rx="8.5" ry="6.5" fill="#b7cab0" />
+                <circle cx="14" cy="19" r="4.5" fill="#d0dec9" />
+                <circle cx="26" cy="19" r="4.5" fill="#d0dec9" />
+              </g>
+              <rect x="19" y="8" width="2" height="14" rx="1" fill="#5e6b5a" />
+            </svg>
+
+            <svg class="bouquet-svg" viewBox="0 0 320 290" role="img" aria-label="Buket bunga lucu tersenyum">
+              <!-- Back Wrapper Cone -->
+              <polygon points="48,136 272,136 160,275" fill="#fffdf8" stroke="#dfccd2" stroke-width="2.5" stroke-linejoin="round" />
+
+              <!-- Stems -->
+              <line x1="98" y1="108" x2="148" y2="195" stroke="#a6bd9f" stroke-width="5.5" stroke-linecap="round" />
+              <line x1="160" y1="90" x2="160" y2="195" stroke="#9eb697" stroke-width="5.5" stroke-linecap="round" />
+              <line x1="224" y1="108" x2="174" y2="195" stroke="#a6bd9f" stroke-width="5.5" stroke-linecap="round" />
+
+              <!-- Leaves & Baby's breath -->
+              <ellipse cx="116" cy="146" rx="14" ry="7" transform="rotate(-28 116 146)" fill="#9cb595" />
+              <ellipse cx="204" cy="146" rx="14" ry="7" transform="rotate(28 204 146)" fill="#9cb595" />
+              <circle cx="62" cy="133" r="6" fill="#ffffff" stroke="#dfccd2" stroke-width="1.5" />
+              <circle cx="74" cy="126" r="5" fill="#ffffff" stroke="#dfccd2" stroke-width="1.5" />
+              <circle cx="258" cy="133" r="6" fill="#ffffff" stroke="#dfccd2" stroke-width="1.5" />
+              <circle cx="246" cy="126" r="5" fill="#ffffff" stroke="#dfccd2" stroke-width="1.5" />
+
+              <!-- FLOWER 1: Kawaii Tulip (Left) -->
+              <g class="bouquet-flower kawaii-sway-1" data-bouquet-id="0" tabindex="0" role="button" aria-label="Bunga Tulip Lucu">
+                <path d="M72,96 C72,62 96,52 96,52 C96,52 120,62 120,96 C120,114 109,122 96,122 C83,122 72,114 72,96 Z" fill="#f3a6bf" stroke="#d97b9b" stroke-width="1.8" />
+                <path d="M84,96 C84,70 96,58 96,58 C96,58 108,70 108,96 C108,110 102,118 96,118 C90,118 84,110 84,96 Z" fill="#f8bfd2" />
+                <!-- Cute Face -->
+                <g class="kawaii-face" transform="translate(96, 98)">
+                  <ellipse cx="-8" cy="2" rx="3" ry="1.8" fill="#e57a99" opacity="0.55" />
+                  <ellipse cx="8" cy="2" rx="3" ry="1.8" fill="#e57a99" opacity="0.55" />
+                  <circle class="kawaii-eye" cx="-5.5" cy="-1.5" r="2.2" fill="#4f2d39" />
+                  <circle class="kawaii-eye" cx="5.5" cy="-1.5" r="2.2" fill="#4f2d39" />
+                  <path d="M-3,2 Q0,5.5 3,2" fill="none" stroke="#4f2d39" stroke-width="1.8" stroke-linecap="round" />
+                </g>
+              </g>
+
+              <!-- FLOWER 2: Kawaii Peony / Rose (Center) -->
+              <g class="bouquet-flower kawaii-sway-2" data-bouquet-id="1" tabindex="0" role="button" aria-label="Bunga Mawar Lucu">
+                <circle cx="160" cy="74" r="34" fill="#f5b3c8" stroke="#d97b9b" stroke-width="1.8" />
+                <circle cx="144" cy="60" r="14" fill="#f09db8" />
+                <circle cx="176" cy="60" r="14" fill="#f09db8" />
+                <circle cx="160" cy="54" r="15" fill="#f7c4d4" />
+                <circle cx="160" cy="78" r="22" fill="#fbd8e4" stroke="#df83a2" stroke-width="1.5" />
+                <!-- Cute Face -->
+                <g class="kawaii-face" transform="translate(160, 79)">
+                  <ellipse cx="-10" cy="2" rx="3.5" ry="2" fill="#e57a99" opacity="0.55" />
+                  <ellipse cx="10" cy="2" rx="3.5" ry="2" fill="#e57a99" opacity="0.55" />
+                  <circle class="kawaii-eye" cx="-6.5" cy="-2" r="2.4" fill="#4f2d39" />
+                  <circle class="kawaii-eye" cx="6.5" cy="-2" r="2.4" fill="#4f2d39" />
+                  <path d="M-4,2.5 Q0,6.5 4,2.5" fill="none" stroke="#4f2d39" stroke-width="2" stroke-linecap="round" />
+                </g>
+              </g>
+
+              <!-- FLOWER 3: Kawaii Daisy (Right) -->
+              <g class="bouquet-flower kawaii-sway-3" data-bouquet-id="2" tabindex="0" role="button" aria-label="Bunga Daisy Lucu">
+                <g transform="translate(226, 94)">
+                  <ellipse cx="0" cy="-24" rx="8.5" ry="13" fill="#ffffff" stroke="#e2b4c4" stroke-width="1.5" />
+                  <ellipse cx="0" cy="24" rx="8.5" ry="13" fill="#ffffff" stroke="#e2b4c4" stroke-width="1.5" />
+                  <ellipse cx="-24" cy="0" rx="13" ry="8.5" fill="#ffffff" stroke="#e2b4c4" stroke-width="1.5" />
+                  <ellipse cx="24" cy="0" rx="13" ry="8.5" fill="#ffffff" stroke="#e2b4c4" stroke-width="1.5" />
+                  <ellipse cx="-17" cy="-17" rx="8.5" ry="12" transform="rotate(-45 -17 -17)" fill="#ffffff" stroke="#e2b4c4" stroke-width="1.5" />
+                  <ellipse cx="17" cy="-17" rx="8.5" ry="12" transform="rotate(45 17 -17)" fill="#ffffff" stroke="#e2b4c4" stroke-width="1.5" />
+                  <ellipse cx="-17" cy="17" rx="8.5" ry="12" transform="rotate(45 -17 17)" fill="#ffffff" stroke="#e2b4c4" stroke-width="1.5" />
+                  <ellipse cx="17" cy="17" rx="8.5" ry="12" transform="rotate(-45 17 17)" fill="#ffffff" stroke="#e2b4c4" stroke-width="1.5" />
+                  <circle cx="0" cy="0" r="15.5" fill="#f9cbd9" />
+                  <!-- Cute Face -->
+                  <g class="kawaii-face">
+                    <ellipse cx="-7.5" cy="2" rx="2.8" ry="1.7" fill="#e57a99" opacity="0.55" />
+                    <ellipse cx="7.5" cy="2" rx="2.8" ry="1.7" fill="#e57a99" opacity="0.55" />
+                    <circle class="kawaii-eye" cx="-5" cy="-1.5" r="2.1" fill="#4f2d39" />
+                    <circle class="kawaii-eye" cx="5" cy="-1.5" r="2.1" fill="#4f2d39" />
+                    <path d="M-3,2 Q0,5 3,2" fill="none" stroke="#4f2d39" stroke-width="1.8" stroke-linecap="round" />
+                  </g>
+                </g>
+              </g>
+
+              <!-- Front Wrapper Fold -->
+              <polygon points="48,136 160,164 272,136 160,275" fill="#fffaf4" fill-opacity="0.92" stroke="#dfccd2" stroke-width="2.5" stroke-linejoin="round" />
+              <line x1="160" y1="164" x2="160" y2="275" stroke="#eadce0" stroke-width="1.8" />
+
+              <!-- Pink Ribbon Bow -->
+              <g transform="translate(160, 212)">
+                <path d="M-28,-3 L28,-3" stroke="#f09bb7" stroke-width="6" stroke-linecap="round" />
+                <path d="M-2,0 C-22,-18 -34,-2 -20,8 C-10,13 -2,3 -2,0 Z" fill="#f4abc3" stroke="#e281a2" stroke-width="1.2" />
+                <path d="M2,0 C22,-18 34,-2 20,8 C10,13 2,3 2,0 Z" fill="#f4abc3" stroke="#e281a2" stroke-width="1.2" />
+                <path d="M-4,4 L-16,34 L-10,36 L0,6 Z" fill="#f09bb7" />
+                <path d="M4,4 L16,34 L10,36 L0,6 Z" fill="#f09bb7" />
+                <circle cx="0" cy="1" r="6" fill="#e887a7" />
+              </g>
+            </svg>
+          </div>
+
+          <!-- Bouquet Message Bubble -->
+          <div class="message-card" id="bouquet-message-box">
+            <p class="message-card-text" id="bouquet-message-text">
+              Sentuh salah satu bunga di atas untuk melihat pesan kecil untukmu, Celsie ♡
+            </p>
+          </div>
+
+          <button class="primary-btn next-scene-btn" data-next="3" type="button">
+            <span>Lanjut ke Kenangan Kita</span>
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+
+        <footer class="scene-footer">Tap any flower for hearts &amp; sparkles</footer>
+      </section>
+
+      <!-- ==================== SCENE 3: OUR BEAUTIFUL MEMORIES (4 PHOTOS) ==================== -->
+      <section class="scene" data-scene="3" aria-label="Scene 3: Galeri Kenangan">
+        <div class="scene-inner">
+          <h2 class="script-title scene-heading">Our Beautiful Memories</h2>
+          <p class="subtitle-text">
+            Di antara banyak hal indah di dunia, kamu tetap menjadi favoritku.
+          </p>
+
+          <div class="polaroid-stack" id="polaroid-stack">
+            <!-- Photo 1 -->
+            <article class="polaroid-card tilt-left" data-photo-index="0">
+              <span class="washi-tape tape-pink" aria-hidden="true"></span>
+              <span class="sticker-flower" aria-hidden="true">✿</span>
+              <div class="polaroid-photo-wrap" role="button" tabindex="0" aria-label="Perbesar foto Celsie 1">
+                <img
+                  src="images/IMG-20261024-WA0037.jpg"
+                  data-fallback="IMG-20261024-WA0037.jpg"
+                  alt="Foto Celsie Olivia tersenyum manis mengedipkan mata"
+                />
+              </div>
+              <div class="polaroid-caption-row">
+                <div>
+                  <h3 class="polaroid-caption">My Cute Wink Girl ♡</h3>
+                  <p class="polaroid-hint">Tap to tilt &amp; enlarge</p>
+                </div>
+                <button class="cam-badge" type="button" data-zoom-index="0" aria-label="Lihat foto lebih besar">
+                  🔍
+                </button>
+              </div>
+            </article>
+
+            <!-- Photo 2 -->
+            <article class="polaroid-card tilt-right" data-photo-index="1">
+              <span class="washi-tape tape-sage" aria-hidden="true"></span>
+              <span class="sticker-dots" aria-hidden="true">••</span>
+              <div class="polaroid-photo-wrap" role="button" tabindex="0" aria-label="Perbesar foto Celsie 2">
+                <img
+                  src="images/IMG-20261031-WA0021.jpg"
+                  data-fallback="IMG-20261031-WA0021.jpg"
+                  alt="Foto Celsie Olivia tampil anggun dengan balutan hitam emas"
+                />
+              </div>
+              <div class="polaroid-caption-row">
+                <div>
+                  <h3 class="polaroid-caption">So Pretty &amp; Elegant ♡</h3>
+                  <p class="polaroid-hint">Tap to tilt &amp; enlarge</p>
+                </div>
+                <button class="cam-badge" type="button" data-zoom-index="1" aria-label="Lihat foto lebih besar">
+                  🔍
+                </button>
+              </div>
+            </article>
+
+            <!-- Photo 3 -->
+            <article class="polaroid-card tilt-left" data-photo-index="2">
+              <span class="washi-tape tape-pink" aria-hidden="true"></span>
+              <span class="sticker-heart" aria-hidden="true">♥</span>
+              <div class="polaroid-photo-wrap" role="button" tabindex="0" aria-label="Perbesar foto Celsie 3">
+                <img
+                  src="images/IMG-20261206-WA0011.jpg"
+                  data-fallback="IMG-20261206-WA0011.jpg"
+                  alt="Foto manis Celsie Olivia dengan kalung pita"
+                />
+              </div>
+              <div class="polaroid-caption-row">
+                <div>
+                  <h3 class="polaroid-caption">Softest Glow, My Favorite ♡</h3>
+                  <p class="polaroid-hint">Tap to tilt &amp; enlarge</p>
+                </div>
+                <button class="cam-badge" type="button" data-zoom-index="2" aria-label="Lihat foto lebih besar">
+                  🔍
+                </button>
+              </div>
+            </article>
+
+            <!-- Photo 4 -->
+            <article class="polaroid-card tilt-right" data-photo-index="3">
+              <span class="washi-tape tape-cream" aria-hidden="true"></span>
+              <span class="sticker-flower bottom-sticker" aria-hidden="true">❀</span>
+              <div class="polaroid-photo-wrap" role="button" tabindex="0" aria-label="Perbesar foto Celsie 4">
+                <img
+                  src="images/IMG-20261209-WA0045.jpg"
+                  data-fallback="IMG-20261209-WA0045.jpg"
+                  alt="Foto cantik Celsie Olivia berbaju biru pastel"
+                />
+              </div>
+              <div class="polaroid-caption-row">
+                <div>
+                  <h3 class="polaroid-caption">Always My Precious One ♡</h3>
+                  <p class="polaroid-hint">Tap to tilt &amp; enlarge</p>
+                </div>
+                <button class="cam-badge" type="button" data-zoom-index="3" aria-label="Lihat foto lebih besar">
+                  🔍
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <button class="primary-btn next-scene-btn" data-next="4" type="button">
+            <span>Petik Bunga</span>
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+
+        <footer class="scene-footer">Tap any Polaroid to enlarge &amp; read Dzaki's note ♡</footer>
+      </section>
+
+      <!-- ==================== SCENE 4: PICK A FLOWER (5 ANIMATED FLOWERS) ==================== -->
+      <section class="scene" data-scene="4" aria-label="Scene 4: Petik 5 Bunga Pesan">
+        <div class="scene-inner scene-center">
+          <h2 class="script-title scene-heading">Pick a Flower</h2>
+          <p class="subtitle-text">
+            Setiap bunga menyimpan satu pesan kecil untukmu, Celsie.
+          </p>
+
+          <!-- Progress Counter -->
+          <div class="progress-wrapper">
+            <div class="progress-header">
+              <span>Bunga terbuka</span>
+              <span class="progress-badge" id="flower-progress-badge">0 / 5</span>
+            </div>
+            <div class="progress-track" aria-hidden="true">
+              <div class="progress-fill" id="flower-progress-fill"></div>
+            </div>
+          </div>
+
+          <!-- 5 Cute Animated Flower Cards -->
+          <div class="flower-grid" id="flower-grid">
+            <!-- Bunga 1: Pink Blossom -->
+            <button class="flower-card" type="button" data-flower-idx="0">
+              <span class="opened-tag" aria-hidden="true">✓</span>
+              <svg class="mini-kawaii-flower anim-bob-1" viewBox="0 0 80 102" aria-hidden="true">
+                <line x1="40" y1="45" x2="40" y2="95" stroke="#9db697" stroke-width="5" stroke-linecap="round" />
+                <ellipse cx="30" cy="74" rx="11" ry="5.5" transform="rotate(-24 30 74)" fill="#b7cab0" />
+                <circle cx="40" cy="22" r="11" fill="#f7c8d8" />
+                <circle cx="55" cy="33" r="11" fill="#f7c8d8" />
+                <circle cx="50" cy="49" r="11" fill="#f7c8d8" />
+                <circle cx="30" cy="49" r="11" fill="#f7c8d8" />
+                <circle cx="25" cy="33" r="11" fill="#f7c8d8" />
+                <circle cx="40" cy="36" r="12" fill="#e98aa8" />
+                <circle class="kawaii-eye" cx="36" cy="35" r="1.8" fill="#4f2d39" />
+                <circle class="kawaii-eye" cx="44" cy="35" r="1.8" fill="#4f2d39" />
+                <path d="M37.5,38.5 Q40,41 42.5,38.5" fill="none" stroke="#4f2d39" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+              <span class="flower-label">Bunga 1</span>
+            </button>
+
+            <!-- Bunga 2: Pink Tulip -->
+            <button class="flower-card" type="button" data-flower-idx="1">
+              <span class="opened-tag" aria-hidden="true">✓</span>
+              <svg class="mini-kawaii-flower anim-bob-2" viewBox="0 0 80 102" aria-hidden="true">
+                <line x1="40" y1="48" x2="40" y2="95" stroke="#9db697" stroke-width="5" stroke-linecap="round" />
+                <ellipse cx="50" cy="74" rx="11" ry="5.5" transform="rotate(24 50 74)" fill="#b7cab0" />
+                <path d="M25,38 C25,18 40,12 40,12 C40,12 55,18 55,38 C55,48 48,54 40,54 C32,54 25,48 25,38 Z" fill="#f19eb9" stroke="#d87999" stroke-width="1.5" />
+                <path d="M33,38 C33,22 40,16 40,16 C40,16 47,22 47,38 C47,46 44,51 40,51 C36,51 33,46 33,38 Z" fill="#f8bfd2" />
+                <circle class="kawaii-eye" cx="36" cy="36" r="1.8" fill="#4f2d39" />
+                <circle class="kawaii-eye" cx="44" cy="36" r="1.8" fill="#4f2d39" />
+                <path d="M37.5,39.5 Q40,42 42.5,39.5" fill="none" stroke="#4f2d39" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+              <span class="flower-label">Bunga 2</span>
+            </button>
+
+            <!-- Bunga 3: Cross-Petal White Daisy -->
+            <button class="flower-card" type="button" data-flower-idx="2">
+              <span class="opened-tag" aria-hidden="true">✓</span>
+              <svg class="mini-kawaii-flower anim-bob-3" viewBox="0 0 80 102" aria-hidden="true">
+                <line x1="40" y1="45" x2="40" y2="95" stroke="#9db697" stroke-width="5" stroke-linecap="round" />
+                <ellipse cx="30" cy="74" rx="11" ry="5.5" transform="rotate(-24 30 74)" fill="#b7cab0" />
+                <ellipse cx="40" cy="20" rx="7.5" ry="12" fill="#fffefe" stroke="#e2b4c4" stroke-width="1.5" />
+                <ellipse cx="40" cy="52" rx="7.5" ry="12" fill="#fffefe" stroke="#e2b4c4" stroke-width="1.5" />
+                <ellipse cx="24" cy="36" rx="12" ry="7.5" fill="#fffefe" stroke="#e2b4c4" stroke-width="1.5" />
+                <ellipse cx="56" cy="36" rx="12" ry="7.5" fill="#fffefe" stroke="#e2b4c4" stroke-width="1.5" />
+                <circle cx="40" cy="36" r="11.5" fill="#f7c8d8" />
+                <circle class="kawaii-eye" cx="36" cy="35" r="1.8" fill="#4f2d39" />
+                <circle class="kawaii-eye" cx="44" cy="35" r="1.8" fill="#4f2d39" />
+                <path d="M37.5,38.5 Q40,41 42.5,38.5" fill="none" stroke="#4f2d39" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+              <span class="flower-label">Bunga 3</span>
+            </button>
+
+            <!-- Bunga 4: Round Peony -->
+            <button class="flower-card" type="button" data-flower-idx="3">
+              <span class="opened-tag" aria-hidden="true">✓</span>
+              <svg class="mini-kawaii-flower anim-bob-2" viewBox="0 0 80 102" aria-hidden="true">
+                <line x1="40" y1="45" x2="40" y2="95" stroke="#9db697" stroke-width="5" stroke-linecap="round" />
+                <ellipse cx="50" cy="74" rx="11" ry="5.5" transform="rotate(24 50 74)" fill="#b7cab0" />
+                <circle cx="40" cy="35" r="19" fill="#f09cb7" />
+                <circle cx="40" cy="35" r="13.5" fill="#f9d0dd" stroke="#dc7b9c" stroke-width="1.2" />
+                <circle class="kawaii-eye" cx="36" cy="34" r="1.8" fill="#4f2d39" />
+                <circle class="kawaii-eye" cx="44" cy="34" r="1.8" fill="#4f2d39" />
+                <path d="M37.5,37.5 Q40,40 42.5,37.5" fill="none" stroke="#4f2d39" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+              <span class="flower-label">Bunga 4</span>
+            </button>
+
+            <!-- Bunga 5: Sakura Flower -->
+            <button class="flower-card" type="button" data-flower-idx="4">
+              <span class="opened-tag" aria-hidden="true">✓</span>
+              <svg class="mini-kawaii-flower anim-bob-1" viewBox="0 0 80 102" aria-hidden="true">
+                <line x1="40" y1="45" x2="40" y2="95" stroke="#9db697" stroke-width="5" stroke-linecap="round" />
+                <ellipse cx="30" cy="74" rx="11" ry="5.5" transform="rotate(-24 30 74)" fill="#b7cab0" />
+                <circle cx="40" cy="21" r="10.5" fill="#fad2df" />
+                <circle cx="54" cy="31" r="10.5" fill="#fad2df" />
+                <circle cx="49" cy="48" r="10.5" fill="#fad2df" />
+                <circle cx="31" cy="48" r="10.5" fill="#fad2df" />
+                <circle cx="26" cy="31" r="10.5" fill="#fad2df" />
+                <circle cx="40" cy="35" r="11" fill="#ec8eab" />
+                <circle class="kawaii-eye" cx="36" cy="34" r="1.8" fill="#4f2d39" />
+                <circle class="kawaii-eye" cx="44" cy="34" r="1.8" fill="#4f2d39" />
+                <path d="M37.5,37.5 Q40,40 42.5,37.5" fill="none" stroke="#4f2d39" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+              <span class="flower-label">Bunga 5</span>
+            </button>
+          </div>
+
+          <!-- Revealed Secret Message Card -->
+          <div class="message-card pick-message-card" id="pick-message-card">
+            <p class="message-card-label" id="pick-message-label">Pilih salah satu bunga di atas</p>
+            <p class="message-card-text" id="pick-message-text">
+              Ada 5 pesan rahasia yang menunggu untuk dibuka ♡
+            </p>
+          </div>
+
+          <button class="primary-btn next-scene-btn" data-next="5" type="button">
+            <span>Baca Surat Cinta</span>
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+
+        <footer class="scene-footer" id="pick-footer">Open all 5 flowers to collect every message</footer>
+      </section>
+
+      <!-- ==================== SCENE 5: LOVE LETTER ==================== -->
+      <section class="scene" data-scene="5" aria-label="Scene 5: Surat Cinta">
+        <div class="scene-inner">
+          <h2 class="script-title scene-heading">A Letter for Celsie</h2>
+
+          <div class="letter-paper">
+            <!-- Top-left corner cute flower -->
+            <svg class="letter-flower letter-flower-tl" viewBox="0 0 60 50" aria-hidden="true">
+              <ellipse cx="38" cy="14" rx="14" ry="6" transform="rotate(-15 38 14)" fill="#9eb897" />
+              <ellipse cx="16" cy="34" rx="12" ry="6" transform="rotate(-65 16 34)" fill="#b1c7ab" />
+              <circle cx="24" cy="22" r="14" fill="#f2a2bc" />
+              <circle cx="24" cy="22" r="5.5" fill="#fff4f7" />
+            </svg>
+
+            <!-- Bottom-right corner cute flower -->
+            <svg class="letter-flower letter-flower-br" viewBox="0 0 60 50" aria-hidden="true">
+              <ellipse cx="20" cy="35" rx="14" ry="6" transform="rotate(-15 20 35)" fill="#9eb897" />
+              <ellipse cx="44" cy="18" rx="12" ry="6" transform="rotate(-65 44 18)" fill="#b1c7ab" />
+              <circle cx="34" cy="26" r="14" fill="#f2a2bc" />
+              <circle cx="34" cy="26" r="5.5" fill="#fff4f7" />
+            </svg>
+
+            <div class="letter-body">
+              <p class="letter-salutation">Dear Celsie Olivia,</p>
+
+              <p class="letter-paragraph">
+                Aku mungkin bukan seseorang yang selalu pandai merangkai kata. Tapi aku ingin kamu tahu bahwa kehadiranmu adalah salah satu hal indah yang aku syukuri.
+              </p>
+
+              <p class="letter-paragraph">
+                Bunga ini memang tidak bisa kamu genggam, tetapi semoga bisa membuatmu tersenyum.
+              </p>
+
+              <p class="letter-paragraph">
+                Kalau suatu hari kamu merasa lelah, ingatlah bahwa ada seseorang yang selalu ingin melihatmu bahagia.
+              </p>
+
+              <p class="letter-paragraph">
+                Tetaplah menjadi Celsie yang aku kenal, dengan segala hal kecil yang membuatmu begitu istimewa.
+              </p>
+
+              <p class="letter-highlight">I love you, today and all the days after.</p>
+
+              <div class="letter-signature">
+                <p>With love,</p>
+                <p class="signature-name">Muhammad Dzaki ♡</p>
+              </div>
+            </div>
+          </div>
+
+          <button class="primary-btn next-scene-btn" data-next="6" type="button">
+            <span>Buka Kejutan Terakhir</span>
+            <span aria-hidden="true">→</span>
+          </button>
+        </div>
+
+        <footer class="scene-footer">Written with all my heart by Muhammad Dzaki for Celsie</footer>
+      </section>
+
+      <!-- ==================== SCENE 6: FINALE HEART BOUQUET ==================== -->
+      <section class="scene" data-scene="6" aria-label="Scene 6: Penutup Kejutan">
+        <div class="scene-inner scene-center">
+          <!-- Cute Animated Heart-Shaped Bouquet -->
+          <div class="heart-bouquet-stage">
+            <svg class="butterfly butterfly-pink finale-bf-1" viewBox="0 0 40 30" aria-hidden="true">
+              <g class="butterfly-wings">
+                <ellipse cx="12" cy="14" rx="9" ry="7" fill="#f4a8c0" />
+                <ellipse cx="28" cy="14" rx="9" ry="7" fill="#f4a8c0" />
+                <circle cx="14" cy="19" r="5" fill="#f9c8d8" />
+                <circle cx="26" cy="19" r="5" fill="#f9c8d8" />
+              </g>
+              <rect x="19" y="8" width="2" height="14" rx="1" fill="#7c4759" />
+            </svg>
+
+            <svg class="butterfly butterfly-sage finale-bf-2" viewBox="0 0 40 30" aria-hidden="true">
+              <g class="butterfly-wings">
+                <ellipse cx="12" cy="14" rx="8.5" ry="6.5" fill="#b7cab0" />
+                <ellipse cx="28" cy="14" rx="8.5" ry="6.5" fill="#b7cab0" />
+                <circle cx="14" cy="19" r="4.5" fill="#d0dec9" />
+                <circle cx="26" cy="19" r="4.5" fill="#d0dec9" />
+              </g>
+              <rect x="19" y="8" width="2" height="14" rx="1" fill="#5e6b5a" />
+            </svg>
+
+            <button
+              id="heart-bouquet-btn"
+              class="heart-bouquet-btn"
+              type="button"
+              aria-label="Sentuh buket bunga bentuk hati"
+            >
+              <svg class="heart-bouquet-svg" viewBox="0 0 280 240" role="img" aria-label="Buket bunga berbentuk hati">
+                <!-- Leaves behind -->
+                <ellipse cx="78" cy="54" rx="22" ry="11" transform="rotate(-35 78 54)" fill="#9cb695" />
+                <ellipse cx="202" cy="54" rx="22" ry="11" transform="rotate(35 202 54)" fill="#9cb695" />
+                <ellipse cx="52" cy="108" rx="22" ry="10" transform="rotate(-12 52 108)" fill="#9cb695" />
+                <ellipse cx="228" cy="108" rx="22" ry="10" transform="rotate(12 228 108)" fill="#9cb695" />
+                <ellipse cx="140" cy="218" rx="20" ry="10" fill="#9cb695" />
+
+                <!-- Heart Arrangement of Rosettes -->
+                <!-- Top lobes -->
+                <g class="rosette-pop" style="--delay: 0s">
+                  <circle cx="98" cy="60" r="24" fill="#f3a6bf" />
+                  <circle cx="98" cy="60" r="12" fill="#fbd7e4" />
+                </g>
+                <g class="rosette-pop" style="--delay: 0.2s">
+                  <circle cx="182" cy="60" r="24" fill="#f3a6bf" />
+                  <circle cx="182" cy="60" r="12" fill="#fbd7e4" />
+                </g>
+                <g class="rosette-pop" style="--delay: 0.4s">
+                  <circle cx="140" cy="70" r="22" fill="#ee91af" />
+                  <circle cx="140" cy="70" r="11" fill="#fbd7e4" />
+                </g>
+
+                <!-- Upper-mid row -->
+                <g class="rosette-pop" style="--delay: 0.15s">
+                  <circle cx="70" cy="96" r="24" fill="#ee91af" />
+                  <circle cx="70" cy="96" r="12" fill="#fbd7e4" />
+                </g>
+                <g class="rosette-pop" style="--delay: 0.35s">
+                  <circle cx="106" cy="98" r="23" fill="#f6b9cd" />
+                  <circle cx="106" cy="98" r="11" fill="#fde6ee" />
+                </g>
+                <g class="rosette-pop" style="--delay: 0.25s">
+                  <circle cx="174" cy="98" r="23" fill="#f6b9cd" />
+                  <circle cx="174" cy="98" r="11" fill="#fde6ee" />
+                </g>
+                <g class="rosette-pop" style="--delay: 0.45s">
+                  <circle cx="210" cy="96" r="24" fill="#ee91af" />
+                  <circle cx="210" cy="96" r="12" fill="#fbd7e4" />
+                </g>
+
+                <!-- Lower-mid row -->
+                <g class="rosette-pop" style="--delay: 0.3s">
+                  <circle cx="92" cy="138" r="22" fill="#f4abc3" />
+                  <circle cx="92" cy="138" r="11" fill="#fbd7e4" />
+                </g>
+                <g class="rosette-pop" style="--delay: 0.5s">
+                  <circle cx="188" cy="138" r="22" fill="#f4abc3" />
+                  <circle cx="188" cy="138" r="11" fill="#fbd7e4" />
+                </g>
+
+                <!-- Taper to tip -->
+                <g class="rosette-pop" style="--delay: 0.2s">
+                  <circle cx="116" cy="168" r="20" fill="#ee91af" />
+                  <circle cx="116" cy="168" r="10" fill="#fbd7e4" />
+                </g>
+                <g class="rosette-pop" style="--delay: 0.4s">
+                  <circle cx="164" cy="168" r="20" fill="#ee91af" />
+                  <circle cx="164" cy="168" r="10" fill="#fbd7e4" />
+                </g>
+                <g class="rosette-pop" style="--delay: 0.1s">
+                  <circle cx="140" cy="196" r="20" fill="#f4abc3" />
+                  <circle cx="140" cy="196" r="10" fill="#fbd7e4" />
+                </g>
+
+                <!-- Center Hero Kawaii Rosette -->
+                <g class="hero-rosette">
+                  <circle cx="140" cy="116" r="30" fill="#e98aa8" stroke="#994b66" stroke-width="2.2" />
+                  <circle cx="140" cy="116" r="18" fill="#fbd7e4" />
+                  <circle class="kawaii-eye" cx="134" cy="114" r="2.2" fill="#5b2c3d" />
+                  <circle class="kawaii-eye" cx="146" cy="114" r="2.2" fill="#5b2c3d" />
+                  <path d="M136.5,119 Q140,122.5 143.5,119" fill="none" stroke="#5b2c3d" stroke-width="2" stroke-linecap="round" />
+                </g>
+              </svg>
+            </button>
+          </div>
+
+          <h2 class="script-title finale-quote">
+            In a garden full of flowers,<br />I would still pick you.
+          </h2>
+          <p class="finale-sub">Always you, Celsie Olivia.</p>
+          <p class="finale-sender">Forever yours, <strong>Muhammad Dzaki</strong> ♡</p>
+
+          <div class="finale-actions">
+            <button id="hug-btn" class="primary-btn" type="button">
+              <span>Peluk Virtual</span>
+              <span aria-hidden="true">🫂</span>
+            </button>
+            <button id="replay-btn" class="outline-btn" type="button">
+              <span>Buka Lagi</span>
+              <span aria-hidden="true">♡</span>
+            </button>
+          </div>
+        </div>
+
+        <footer class="scene-footer">
+          A Little Garden of Love for Celsie Olivia • From Muhammad Dzaki
+        </footer>
+      </section>
+    </main>
+  </div>
+
+  <!-- Lightbox Modal for Photos (Scene 3) -->
+  <div id="photo-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-caption">
+    <div class="modal-card photo-modal-card">
+      <button id="modal-close-btn" class="modal-close" type="button" aria-label="Tutup foto">✕</button>
+      <div class="modal-photo-frame">
+        <img id="modal-img" src="" alt="" />
+      </div>
+      <h3 id="modal-caption" class="polaroid-caption modal-title"></h3>
+      <p id="modal-note" class="modal-note"></p>
+      <span class="modal-from">— Muhammad Dzaki ♡</span>
+    </div>
+  </div>
+
+  <!-- Virtual Hug Modal (Scene 6) -->
+  <div id="hug-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="hug-title">
+    <div class="modal-card hug-modal-card">
+      <div class="hug-emoji-anim" aria-hidden="true">🫂🌸🤍</div>
+      <h3 id="hug-title" class="script-title hug-title">Peluk Hangat Terkirim!</h3>
+      <p class="hug-text">
+        Pelukan virtual paling hangat dari <strong>Muhammad Dzaki</strong> khusus untuk <strong>Celsie Olivia</strong> tersayang. Jangan pernah capek ya, aku selalu ada buat kamu! ♡
+      </p>
+      <div class="hug-counter-pill" id="hug-counter-pill">Pelukan ke-1 hari ini ♥</div>
+      <button id="hug-close-btn" class="primary-btn hug-close-btn" type="button">
+        <span>Makasih Sayang ♡</span>
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
